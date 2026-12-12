@@ -1,0 +1,19 @@
+{
+  "version":1,
+  "bindings":{
+    "MapCursorTeleport":{"key":49,"mods":2,"mode":"press"},
+    "Noclip":{"key":20,"mods":0,"mode":"press"},
+    "SavedLocationNext":{"key":39,"mods":0,"mode":"press"},
+    "SavedLocationPrevious":{"key":37,"mods":0,"mode":"press"},
+    "SavedSlot.1":{"key":49,"mods":3,"mode":"press"},
+    "SavedSlot.2":{"key":50,"mods":3,"mode":"press"},
+    "SavedSlot.3":{"key":51,"mods":3,"mode":"press"},
+    "SavedSlot.4":{"key":52,"mods":3,"mode":"press"},
+    "WorkspaceSearch":{"key":75,"mods":1,"mode":"press"}
+  },
+  "favorites":{"AuraEnabled":true,"Catch":true,"EspMaster":true,"Loot":true,"Move":true,"Vacuum":true},
+  "aliases":{"NicknameAlias":{"enabled":true,"text":"-----"},"UidAlias":{"enabled":true,"text":"-----"}},
+  "theme":"Obsidian",
+  "hud":true,"motion":true,"toasts":true,
+  "saved_step_defaults":true
+}
