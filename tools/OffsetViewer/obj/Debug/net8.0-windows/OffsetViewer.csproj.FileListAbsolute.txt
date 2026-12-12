@@ -1,0 +1,17 @@
+/tmp/Pokiiworld/tools/OffsetViewer/obj/Debug/net8.0-windows/OffsetViewer.GeneratedMSBuildEditorConfig.editorconfig
+/tmp/Pokiiworld/tools/OffsetViewer/obj/Debug/net8.0-windows/OffsetViewer.AssemblyInfoInputs.cache
+/tmp/Pokiiworld/tools/OffsetViewer/obj/Debug/net8.0-windows/OffsetViewer.AssemblyInfo.cs
+/tmp/Pokiiworld/tools/OffsetViewer/obj/Debug/net8.0-windows/OffsetViewer.csproj.CoreCompileInputs.cache
+/tmp/Pokiiworld/tools/OffsetViewer/obj/Debug/net8.0-windows/OffsetViewer.sourcelink.json
+/tmp/Pokiiworld/tools/OffsetViewer/bin/Debug/net8.0-windows/OffsetViewer
+/tmp/Pokiiworld/tools/OffsetViewer/bin/Debug/net8.0-windows/OffsetViewer.deps.json
+/tmp/Pokiiworld/tools/OffsetViewer/bin/Debug/net8.0-windows/OffsetViewer.runtimeconfig.json
+/tmp/Pokiiworld/tools/OffsetViewer/bin/Debug/net8.0-windows/OffsetViewer.runtimeconfig.dev.json
+/tmp/Pokiiworld/tools/OffsetViewer/bin/Debug/net8.0-windows/OffsetViewer.dll
+/tmp/Pokiiworld/tools/OffsetViewer/bin/Debug/net8.0-windows/OffsetViewer.pdb
+/tmp/Pokiiworld/tools/OffsetViewer/obj/Debug/net8.0-windows/OffsetViewer.dll
+/tmp/Pokiiworld/tools/OffsetViewer/obj/Debug/net8.0-windows/refint/OffsetViewer.dll
+/tmp/Pokiiworld/tools/OffsetViewer/obj/Debug/net8.0-windows/OffsetViewer.pdb
+/tmp/Pokiiworld/tools/OffsetViewer/obj/Debug/net8.0-windows/OffsetViewer.genruntimeconfig.cache
+/tmp/Pokiiworld/tools/OffsetViewer/obj/Debug/net8.0-windows/ref/OffsetViewer.dll
+/tmp/Pokiiworld/tools/OffsetViewer/obj/Debug/net8.0-windows/OffsetVi.155C5B8C.Up2Date
